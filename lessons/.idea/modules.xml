@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/0threadscreation/0threadscreation.iml" filepath="$PROJECT_DIR$/0threadscreation/0threadscreation.iml" />
+      <module fileurl="file://$PROJECT_DIR$/1threadlifecycle/1threadlifecycle.iml" filepath="$PROJECT_DIR$/1threadlifecycle/1threadlifecycle.iml" />
+      <module fileurl="file://$PROJECT_DIR$/2threadmethods/2threadmethods.iml" filepath="$PROJECT_DIR$/2threadmethods/2threadmethods.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3threadSynchronization/3threadSynchronization.iml" filepath="$PROJECT_DIR$/3threadSynchronization/3threadSynchronization.iml" />
+      <module fileurl="file://$PROJECT_DIR$/4threadLocks/4threadLocks.iml" filepath="$PROJECT_DIR$/4threadLocks/4threadLocks.iml" />
+      <module fileurl="file://$PROJECT_DIR$/5threadReadWriteLocks/5threadReadWriteLocks.iml" filepath="$PROJECT_DIR$/5threadReadWriteLocks/5threadReadWriteLocks.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lessons.iml" filepath="$PROJECT_DIR$/lessons.iml" />
+    </modules>
+  </component>
+</project>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/lessons/0threadscreation/0threadscreation.iml" filepath="$PROJECT_DIR$/lessons/0threadscreation/0threadscreation.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lessons/1threadlifecycle/1threadlifecycle.iml" filepath="$PROJECT_DIR$/lessons/1threadlifecycle/1threadlifecycle.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lessons/2threadmethods/2threadmethods.iml" filepath="$PROJECT_DIR$/lessons/2threadmethods/2threadmethods.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lessons/3threadSynchronization/3threadSynchronization.iml" filepath="$PROJECT_DIR$/lessons/3threadSynchronization/3threadSynchronization.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lessons/4threadLocks/4threadLocks.iml" filepath="$PROJECT_DIR$/lessons/4threadLocks/4threadLocks.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lessons/5threadReadWriteLocks/5threadReadWriteLocks.iml" filepath="$PROJECT_DIR$/lessons/5threadReadWriteLocks/5threadReadWriteLocks.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lessons/6ThreadCommunication/6ThreadCommunication.iml" filepath="$PROJECT_DIR$/lessons/6ThreadCommunication/6ThreadCommunication.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lessons/7threadExecutorFramework/7threadExecutorFramework.iml" filepath="$PROJECT_DIR$/lessons/7threadExecutorFramework/7threadExecutorFramework.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lessons/8threadVolatileAndAtomic/8threadVolatileAndAtomic.iml" filepath="$PROJECT_DIR$/lessons/8threadVolatileAndAtomic/8threadVolatileAndAtomic.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lessons/lessons.iml" filepath="$PROJECT_DIR$/lessons/lessons.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/multithreading.iml" filepath="$PROJECT_DIR$/.idea/multithreading.iml" />
+    </modules>
+  </component>
+</project>
